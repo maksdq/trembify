@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Trembify</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo-area">
+      <img src="../icons/icon32.png" alt="Tremba" class="logo">
+      <span class="title">Trembify</span>
+    </div>
+    <label class="switch" title="Увімкнути/Вимкнути">
+      <input type="checkbox" id="enabled-toggle" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="section">
+    <div class="label-with-value">
+      <label class="section-label">Вибір облич для прев'ю</label>
+      <button type="button" id="toggle-all-btn" class="toggle-btn">Обрати всі</button>
+    </div>
+    <div class="faces-preview">
+      <div class="face-card selected" data-id="1">
+        <span class="badge">✓</span>
+        <img src="../images/1.png" alt="Варіант 1">
+        <span>№1</span>
+      </div>
+      <div class="face-card selected" data-id="2">
+        <span class="badge">✓</span>
+        <img src="../images/2.png" alt="Варіант 2">
+        <span>№2</span>
+      </div>
+      <div class="face-card selected" data-id="3">
+        <span class="badge">✓</span>
+        <img src="../images/3.png" alt="Варіант 3">
+        <span>№3</span>
+      </div>
+      <div class="face-card selected" data-id="4">
+        <span class="badge">✓</span>
+        <img src="../images/4.png" alt="Варіант 4">
+        <span>№4</span>
+      </div>
+      <div class="face-card selected" data-id="5">
+        <span class="badge">✓</span>
+        <img src="../images/5.png" alt="Варіант 5">
+        <span>№5</span>
+      </div>
+      <div class="face-card selected" data-id="6">
+        <span class="badge">✓</span>
+        <img src="../images/6.png" alt="Варіант 6">
+        <span>№6</span>
+      </div>
+      <div class="face-card selected" data-id="7">
+        <span class="badge">✓</span>
+        <img src="../images/7.png" alt="Варіант 7">
+        <span>№7</span>
+      </div>
+      <div class="face-card selected" data-id="8">
+        <span class="badge">✓</span>
+        <img src="../images/8.png" alt="Варіант 8">
+        <span>№8</span>
+      </div>
+      <div class="face-card selected" data-id="9">
+        <span class="badge">✓</span>
+        <img src="../images/9.png" alt="Варіант 9">
+        <span>№9</span>
+      </div>
+    </div>
+    <div class="selection-status" id="selection-status">
+      Активно: всі 9 фото (випадково)
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="label-with-value">
+      <label class="section-label" for="scale-range">Масштаб обличчя</label>
+      <span id="scale-val" class="val-badge">100%</span>
+    </div>
+    <input type="range" id="scale-range" min="50" max="100" value="100" class="control-range">
+  </div>
+
+  <div class="footer">
+    <a href="https://t.me/trembainside" target="_blank" rel="noopener noreferrer" class="telegram-link">@trembainside</a>
+    <span class="version-text">v1.5.0</span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

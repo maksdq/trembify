@@ -1,0 +1,111 @@
+/* Tremba Preview YouTube Extension Styles v1.5.0 */
+
+/* Оверлей голови — завжди зліва знизу */
+.tremba-head-overlay {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: left bottom !important;
+  pointer-events: none !important;
+  user-select: none !important;
+  -webkit-user-drag: none !important;
+  z-index: 1 !important;
+  display: block !important;
+  opacity: 1 !important;
+  transform-origin: bottom left;
+  transition: opacity 0.12s ease !important;
+}
+
+/* 1. ПОВНІСТЮ ВИМИКАЄМО ДЛЯ SHORTS, ФІЛЬМІВ, ІГОР ТА ПЛЕЙЛИСТІВ */
+ytd-reel-item-renderer .tremba-head-overlay,
+ytd-reel-shelf-renderer .tremba-head-overlay,
+ytd-reel-video-renderer .tremba-head-overlay,
+ytd-shorts .tremba-head-overlay,
+[is-shorts] .tremba-head-overlay,
+ytm-shorts-lockup-view-model .tremba-head-overlay,
+yt-shorts-lockup-view-model .tremba-head-overlay,
+yt-shorts-video-title-view-model .tremba-head-overlay,
+a[href*="/shorts/"] .tremba-head-overlay,
+ytd-movie-renderer .tremba-head-overlay,
+ytd-grid-movie-renderer .tremba-head-overlay,
+ytd-compact-movie-renderer .tremba-head-overlay,
+ytd-rich-movie-renderer .tremba-head-overlay,
+ytd-movie-offer-module-renderer .tremba-head-overlay,
+yt-movie-offer-view-model .tremba-head-overlay,
+ytd-game-card-renderer .tremba-head-overlay,
+ytd-grid-game-renderer .tremba-head-overlay,
+ytd-game-details-renderer .tremba-head-overlay,
+yt-game-details-view-model .tremba-head-overlay,
+[is-movie] .tremba-head-overlay,
+[is-game] .tremba-head-overlay,
+[class*="AspectRatio2By3"] .tremba-head-overlay,
+[class*="AspectRatio3By4"] .tremba-head-overlay,
+[class*="AspectRatioPortrait"] .tremba-head-overlay,
+a[href*="/movie/"] .tremba-head-overlay,
+a[href*="/show/"] .tremba-head-overlay,
+a[href*="/gaming/"] .tremba-head-overlay,
+ytd-playlist-renderer .tremba-head-overlay,
+ytd-grid-playlist-renderer .tremba-head-overlay,
+ytd-compact-playlist-renderer .tremba-head-overlay,
+ytd-rich-grid-playlist-renderer .tremba-head-overlay,
+ytd-playlist-thumbnail .tremba-head-overlay,
+ytd-playlist-panel-renderer .tremba-head-overlay,
+yt-collections-stack .tremba-head-overlay,
+[is-playlist] .tremba-head-overlay,
+a[href*="/playlist?list="] .tremba-head-overlay,
+ytd-rich-item-renderer:has(a[href*="/playlist?list="]) .tremba-head-overlay,
+yt-lockup-view-model:has(a[href*="/playlist?list="]) .tremba-head-overlay {
+  display: none !important;
+}
+
+/* 2. ПРИ НАВЕДЕННІ НА БУДЬ-ЯКИЙ ЕЛЕМЕНТ КАРТКИ ВІДЕО */
+:is(
+  ytd-rich-grid-media,
+  ytd-rich-item-renderer,
+  ytd-video-renderer,
+  ytd-compact-video-renderer,
+  ytd-grid-video-renderer,
+  ytd-playlist-panel-video-renderer,
+  yt-lockup-view-model,
+  ytd-thumbnail,
+  yt-thumbnail-view-model,
+  a#thumbnail,
+  .ytThumbnailViewModelImage
+):hover .tremba-head-overlay {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  display: none !important;
+  pointer-events: none !important;
+}
+
+/* 3. КОЛИ В КАРТЦІ АКТИВНИЙ ВІДЕО-ПЕРЕДОГЛЯД */
+:is(
+  ytd-rich-item-renderer,
+  ytd-rich-grid-media,
+  ytd-video-renderer,
+  ytd-compact-video-renderer,
+  yt-lockup-view-model,
+  ytd-thumbnail,
+  yt-thumbnail-view-model
+):has(#inline-preview-player, ytd-video-preview, ytd-moving-thumbnail-renderer, .ytp-inline-preview-ui) .tremba-head-overlay {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  display: none !important;
+  pointer-events: none !important;
+}
+
+/* Клас примусового приховування через JS */
+.tremba-hover-hidden {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  display: none !important;
+  pointer-events: none !important;
+}
+
+/* Якщо плагін вимкнено */
+body.tremba-disabled .tremba-head-overlay {
+  display: none !important;
+}
