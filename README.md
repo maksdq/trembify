@@ -5,6 +5,10 @@
 Розширення для браузера, яке автоматично підставляє фірмову голову Філіпа Тремби до кожного прев'ю відео на YouTube.
 
 <p>
+  <a href="https://chromewebstore.google.com/detail/trembify/mjaekeokmomdhdjampgjhomhghpapned">
+    <img src="https://img.shields.io/badge/Chrome-%D0%92%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B8-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Встановити для Chrome" />
+  </a>
+  &nbsp;
   <a href="https://addons.mozilla.org/uk/firefox/addon/trembify/">
     <img src="https://img.shields.io/badge/Firefox-%D0%92%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D0%B8-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Встановити для Firefox" />
   </a>
